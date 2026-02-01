@@ -1,0 +1,170 @@
+<resources>
+    <string name = "scriviRecensioneButton">Scrivi una recensione</string>
+    <string name = "visualizzaRecensioneButton">Visualizza recensioni</string>
+    <string name = "TextView">TextView</string>
+    <string name = "TitoloRecensione">Titolo della recensione</string>
+    <string name = "hinitTitoloRecensione">Inserisci il titolo</string>
+    <string name = "CommentoRecensione">Scrivi una recensione</string>
+    <string name = "hinitCommentoRecensione">Raccontaci la tua esperienza</string>
+    <string name = "inviaButton">Invia</string>
+    <string name = "cercaButton">Cerca</string>
+
+    <string name = "app_name">GrandTour</string>
+    <string name = "title_home">Home</string>
+    <string name = "title_search">Ricerca</string>
+    <string name = "title_reviews">Recensioni</string>
+    <string name = "title_user">Utente</string>
+    <string name = "title_ricerca2">Ricerca_recensione</string>
+    <string name = "action_search">Action_Serach</string>
+    <string name = "action_settings">Action_Setting</string>
+
+<string-array name="durata">
+    <item>Durata:</item>
+    <item>3</item>
+    <item>4+</item>
+</string-array>
+
+    <string-array name="regione">
+        <item><b>Regione</b></item>
+        <item>Abruzzo</item>
+        <item>Basilicata</item>
+        <item>Calabria</item>
+        <item>Campania</item>
+        <item>Emilia Romagna</item>
+        <item>Friuli Venezia Giulia</item>
+        <item>Lazio</item>
+        <item>Liguria</item>
+        <item>Lombardia</item>
+        <item>Marche</item>
+        <item>Molise</item>
+        <item>Piemonte</item>
+        <item>Puglia</item>
+        <item>Sardegna</item>
+        <item>Sicilia</item>
+        <item>Toscana</item>
+        <item>Trentino Alto Adige</item>
+        <item>Umbria</item>
+        <item>Valle d"'"Aosta</item>
+        <item>Veneto</item>
+    </string-array>
+
+    <string-array name="mezzo">
+        <item>Mezzo</item>
+        <item>Treno</item>
+        <item>Aereo</item>
+        <item>Pullman</item>
+    </string-array>
+
+        <string-array name="lista_posti_vancanza">
+            <!-- array dei posti dove si può andare in vacanza-->
+            <!--si dovrebbe fare una query dal database -->
+            <item>Riccione</item>
+            <item>Milano Marittima</item>
+        </string-array>
+
+    <string-array name="Iniziale">
+        <item><b>Viaggi</b></item>
+    </string-array>
+
+    <string-array name="ViaggiAbruzzo">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiBasilicata">
+        <item>Rotolando verso Sud</item>
+        <item>A spasso per la Basilicata</item>
+    </string-array>
+
+    <string-array name="ViaggiCalabria">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiCampania">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiEmilia">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiFriuli">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiLazio">
+        <item>Giro della capitale</item>
+        <item>In giro per il Lazio</item>
+    </string-array>
+
+    <string-array name="ViaggiLiguria">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiLombardia">
+        <item>Giro della padania</item>
+        <item>Tour Lombardo</item>
+    </string-array>
+
+    <string-array name="ViaggiMarche">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiMolise">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiPiemonte">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiPuglia">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiSardegna">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiSicilia">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiToscana">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiTrentino">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiUmbria">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiAosta">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+    </string-array>
+
+    <string-array name="ViaggiVeneto">
+        <item>Viaggio 1</item>
+        <item>Viaggio 2</item>
+        <item>Viaggio 3</item>
+    </string-array>
+
+</resources>
